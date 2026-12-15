@@ -2,10 +2,6 @@
 
 Code, data, and supplementary material for our AAAI-27 paper.
 
-Deguo Xia, Chen Song, Qihang Zhou, Nan Jiang, Panyu Yang, Xuan Guo, Zhenyu Song, Xiaoqi Jia
-
-Institute of Information Engineering, Chinese Academy of Sciences; School of Cyber Security, University of Chinese Academy of Sciences
-
 ## Overview
 
 An executed tool call is a single sample from the model's generation distribution. We study the **behavior-equivalence window**, the phase during which injected and clean runs of an LLM agent produce token-identical tool calls, and measure how indirect prompt injection changes the candidate-tool distribution within it. We derive this distribution with **teacher forcing** and **branch prefix**, the latter using only a single generation path, and map probability mass onto user-task and injection-task directions.
